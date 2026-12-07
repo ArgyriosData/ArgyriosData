@@ -13,7 +13,7 @@ My work combines statistical analysis, machine learning, experimentation and ana
 - **Machine Learning:** Scikit-learn, Random Forest, KNN, Regression, Classification, SHAP
 - **Experimentation & Causal Inference:** A/B Testing, Hypothesis Testing, EconML
 - **Data Engineering:** DuckDB, dbt, Apache Airflow
-- **Visualisation:** Matplotlib, Seaborn
+- **Visualisation & BI:** Apache Superset, Matplotlib, Seaborn
 
 ## 🚀 Featured Projects
 
@@ -23,6 +23,9 @@ My work combines statistical analysis, machine learning, experimentation and ana
 End-to-end data pipeline integrating Python-based ingestion, DuckDB, dbt transformations and testing, Apache Airflow orchestration, and machine learning subscription predictions.
 
 ### Product Analytics & Experimentation
+
+**[Fitness App Product & Business Analytics](https://github.com/ArgyriosData/fitness-app-analytics)**  
+End-to-end product analytics project covering user acquisition, activation, engagement, retention, workout behaviour and monetisation, using Python, SQL, DuckDB and Apache Superset dashboards.
 
 **[Mobile Game A/B Testing Pipeline](https://github.com/ArgyriosData/mobile-game-abtesting-pipeline)**  
 End-to-end experimentation workflow covering sample-size planning, retention analysis, statistical testing, confidence intervals and revenue guardrails.
